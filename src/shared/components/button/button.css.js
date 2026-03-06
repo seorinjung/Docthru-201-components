@@ -234,5 +234,5 @@ export const outlineIconMyWork = style({
 //   cursor: 'not-allowed',
 // });
 
-// 이미지 넣는것 해결 못함
+// 이미지 넣는 것 해결 못함
 //css 다시 확인하기
